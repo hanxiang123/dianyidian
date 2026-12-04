@@ -1,0 +1,16 @@
+{
+  "name": "点一点 - 儿童随机练习",
+  "short_name": "点一点",
+  "description": "给孩子的随机练习小助手，汉字、拼音、英语、数字、加减法",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8fc",
+  "theme_color": "#4a90d9",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
