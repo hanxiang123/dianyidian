@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview --host",
     "pack": "npm run build && node scripts/pack-single.mjs",
+    "deploy": "vite build && node scripts/deploy-gh-pages.mjs",
     "bank": "node scripts/build-bank.mjs"
   },
   "dependencies": {
